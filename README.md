@@ -2,12 +2,12 @@
 
 A technology-agnostic framework for structured project development
 
-# Overview
+## Overview
 
  SolutionForge is an independent project focused on developing a structured
  methodology for solving business and technical problems. 
 
- # Methodology
+ ## Methodology
 
  1. Problem Identification
  2. Current-State Analysis
@@ -17,7 +17,7 @@ A technology-agnostic framework for structured project development
  6. Verification
  7. Evaluation
 
-# Applications
+## Applications
 
 This framework is designed to support projects involving:
 
@@ -27,10 +27,10 @@ This framework is designed to support projects involving:
 - Database Development
 - Process Improvement
 
-# Project Status
+## Project Status
 
 Planning and Documentation
 
-# Author
+## Author
 
 Kyle Bren Soliman
